@@ -212,12 +212,3 @@ Anower, M.D. (2025). EEG Decoding of Musical Preferences using Traditional Machi
 * OpenAI ChatGPT for environment + documentation support
 
 ---
-
-# 🎉 You're Done!
-
-If you want:
-
-* a version of this README with emojis removed,
-* a short version for journal submission,
-
-just tell me — I can generate those too.
